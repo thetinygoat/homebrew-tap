@@ -1,6 +1,6 @@
 cask "octal" do
-  version "0.1.1"
-  sha256 "437c1af219edf1377c5958247fb43ccf765d61787f339a5fdd63558bc4d96f1c"
+  version "0.1.2"
+  sha256 "1af60f12900e1638d66e9cb9412f941d8ea5cb4ca3f9d6a500df45cefdadeb30"
 
   url "https://github.com/thetinygoat/octal/releases/download/v#{version}/Octal-#{version}.dmg"
   name "Octal"
@@ -16,8 +16,12 @@ cask "octal" do
 
   app "Octal.app"
 
-  uninstall launchctl: "dev.thetinygoat.octal.helper",
-            quit:      "dev.thetinygoat.octal"
+  uninstall quit:   "dev.thetinygoat.octal",
+            script: {
+              executable:   "#{appdir}/Octal.app/Contents/MacOS/Octal",
+              args:         ["--unregister-helper"],
+              must_succeed: false,
+            }
 
   zap trash: "~/Library/Preferences/dev.thetinygoat.octal.plist"
 end
