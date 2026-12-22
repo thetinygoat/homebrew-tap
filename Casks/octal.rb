@@ -1,6 +1,6 @@
 cask "octal" do
-  version "0.1.0"
-  sha256 "e182bd5192dd15ab1b144a8089736f030ff0edb71a9d26e8e79cfbd0625e15e6"
+  version "0.1.1"
+  sha256 "437c1af219edf1377c5958247fb43ccf765d61787f339a5fdd63558bc4d96f1c"
 
   url "https://github.com/thetinygoat/octal/releases/download/v#{version}/Octal-#{version}.dmg"
   name "Octal"
