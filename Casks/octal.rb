@@ -16,12 +16,13 @@ cask "octal" do
 
   app "Octal.app"
 
-  uninstall quit:   "dev.thetinygoat.octal",
-            script: {
-              executable:   "#{appdir}/Octal.app/Contents/MacOS/Octal",
-              args:         ["--unregister-helper"],
-              must_succeed: false,
-            }
+  uninstall quit: "dev.thetinygoat.octal"
 
-  zap trash: "~/Library/Preferences/dev.thetinygoat.octal.plist"
+  zap script: {
+        executable:   "/bin/sh",
+        args:         ["-c", "[ -x '#{appdir}/Octal.app/Contents/MacOS/Octal' ] && " \
+                             "'#{appdir}/Octal.app/Contents/MacOS/Octal' --unregister-helper; true"],
+        must_succeed: false,
+      },
+      trash:  "~/Library/Preferences/dev.thetinygoat.octal.plist"
 end
