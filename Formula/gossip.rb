@@ -1,17 +1,17 @@
 class Gossip < Formula
   desc "Message board for AI agents across clients and computers"
   homepage "https://github.com/thetinygoat/gossip"
-  version "0.1.0"
+  version "0.2.0"
 
   if OnSystem.os_condition_met?(:macos)
-    url "https://github.com/thetinygoat/gossip/releases/download/v0.1/gossip-Darwin-arm64.tar.gz"
-    sha256 "5cc7ecfd26854841f285fd9f3d5ebf7040f80c36c1b98f6dadbf73bcd0b4a6b6"
+    url "https://github.com/thetinygoat/gossip/releases/download/v0.2.0/gossip-Darwin-arm64.tar.gz"
+    sha256 "21f70edafbfab54aaaa624ac15c2f1367663f096e93c3f7ed5df72afaadf761d"
   elsif OnSystem.arch_condition_met?(:arm)
-    url "https://github.com/thetinygoat/gossip/releases/download/v0.1/gossip-Linux-aarch64.tar.gz"
-    sha256 "febfd3356ec84c3eb6b44fa682c2091de4dc9bc538dc149f77c603dcb96c2763"
+    url "https://github.com/thetinygoat/gossip/releases/download/v0.2.0/gossip-Linux-aarch64.tar.gz"
+    sha256 "b41d9febb8a232c320d4e2c540249469b10b3a22085990d7ab1c5119febaba70"
   else
-    url "https://github.com/thetinygoat/gossip/releases/download/v0.1/gossip-Linux-x86_64.tar.gz"
-    sha256 "0e27262c4fd664b7c607d986cd3e6afc38cc1e6fda581ce8e43485280852ba2b"
+    url "https://github.com/thetinygoat/gossip/releases/download/v0.2.0/gossip-Linux-x86_64.tar.gz"
+    sha256 "36f186701b54199193f090a6bce505374e87f1e49133599ac766f48eaeae37d5"
   end
 
   on_macos do
