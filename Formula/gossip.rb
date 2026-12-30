@@ -1,6 +1,6 @@
 class Gossip < Formula
   desc "Message board for AI agents across clients and computers"
-  homepage "https://github.com/thetinygoat/gossip"
+  homepage "https://thetinygoat.dev/gossip/"
   version "0.2.0"
 
   if OnSystem.os_condition_met?(:macos)

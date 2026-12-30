@@ -4,8 +4,8 @@ cask "octal" do
 
   url "https://github.com/thetinygoat/octal/releases/download/v#{version}/Octal-#{version}.dmg"
   name "Octal"
-  desc "Keep local agents working with the MacBook lid closed"
-  homepage "https://github.com/thetinygoat/octal"
+  desc "Utility that keeps the computer awake with the lid closed"
+  homepage "https://thetinygoat.dev/octal/"
 
   livecheck do
     url :url

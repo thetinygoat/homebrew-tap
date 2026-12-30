@@ -4,7 +4,7 @@ cask "flowterm" do
 
   url "https://github.com/thetinygoat/flow/releases/download/v#{version}/Flow-#{version}.dmg"
   name "Flow"
-  desc "Calmer terminal for everyday work"
+  desc "Terminal emulator with project workspaces"
   homepage "https://getflowterm.app/"
 
   livecheck do
